@@ -7,47 +7,54 @@ import * as S from './BuscaDeEndereco.styles'
 
 const ESPERA_AO_DIGITAR = 300
 const MINIMO_DE_LETRAS = 3
-
-// O Brasil inteiro (oeste, sul, leste, norte), para a busca não sugerir lugares de fora.
-const CAIXA_DO_BRASIL = '-74,-34,-34,6'
+const MAXIMO_DE_SUGESTOES = 5
 
 type Sugestao = { id: string; texto: string; ponto: Ponto }
 
-type LugarDoPhoton = {
-  geometry: { coordinates: [number, number] }
-  properties: {
-    osm_id: number
-    name?: string
-    street?: string
-    city?: string
-    county?: string
-    state?: string
-    countrycode?: string
-  }
+type LugarDaOpenMeteo = {
+  id: number
+  name: string
+  latitude: number
+  longitude: number
+  feature_code?: string
+  admin1?: string
+  admin2?: string
 }
 
-// "Avenida Leopoldino de Oliveira, Uberaba, Minas Gerais", sem repetir o nome quando o lugar
-// já é a cidade.
-function textoDo({ properties: lugar }: LugarDoPhoton) {
-  const partes = [lugar.name ?? lugar.street, lugar.city ?? lugar.county, lugar.state]
+// "Uberlândia, Minas Gerais". O município só entra quando o lugar é um distrito dele.
+function textoDo(lugar: LugarDaOpenMeteo) {
+  const partes = [lugar.name, lugar.admin2, lugar.admin1]
   return [...new Set(partes.filter(Boolean))].join(', ')
 }
 
-async function buscarNoPhoton(texto: string, sinal: AbortSignal): Promise<Sugestao[]> {
-  const parametros = new URLSearchParams({ q: texto, limit: '5', bbox: CAIXA_DO_BRASIL })
-  const resultado = await fetch(`https://photon.komoot.io/api/?${parametros}`, { signal: sinal })
-  const { features } = (await resultado.json()) as { features: LugarDoPhoton[] }
-  return features
-    .filter((lugar) => lugar.properties.countrycode === 'BR')
-    .map((lugar, posicao) => ({
-      id: `${lugar.properties.osm_id}-${posicao}`,
+// O serviço também conhece aeroportos e fazendas; os códigos que começam com PPL são os de
+// cidade, distrito e povoado.
+const ehPovoado = (lugar: LugarDaOpenMeteo) => lugar.feature_code?.startsWith('PPL') ?? false
+
+async function buscarCidades(texto: string, sinal: AbortSignal): Promise<Sugestao[]> {
+  const parametros = new URLSearchParams({
+    name: texto.trim(),
+    count: '10',
+    language: 'pt',
+    countryCode: 'BR',
+  })
+  const resposta = await fetch(`https://geocoding-api.open-meteo.com/v1/search?${parametros}`, {
+    signal: sinal,
+  })
+  // Sem nenhum lugar encontrado, a resposta vem sem o campo "results".
+  const { results = [] } = (await resposta.json()) as { results?: LugarDaOpenMeteo[] }
+  return results
+    .filter(ehPovoado)
+    .slice(0, MAXIMO_DE_SUGESTOES)
+    .map((lugar) => ({
+      id: String(lugar.id),
       texto: textoDo(lugar),
-      ponto: { latitude: lugar.geometry.coordinates[1], longitude: lugar.geometry.coordinates[0] },
+      ponto: { latitude: lugar.latitude, longitude: lugar.longitude },
     }))
 }
 
-// "Buscar cidade ou endereço", pelo Photon (dados do OpenStreetMap). Escolher uma sugestão leva
-// o mapa até lá; quem marca a lavoura continua sendo o marcador do meio.
+// "Buscar cidade", pela Open-Meteo, a mesma da previsão. Escolher uma sugestão leva o mapa até
+// lá; quem marca a lavoura continua sendo o marcador do meio.
 export function BuscaDeEndereco({ aoEscolher }: { aoEscolher: (ponto: Ponto) => void }) {
   const tema = useTheme()
   const id = useId()
@@ -63,7 +70,7 @@ export function BuscaDeEndereco({ aoEscolher }: { aoEscolher: (ponto: Ponto) => 
     const controle = new AbortController()
     const relogio = setTimeout(async () => {
       try {
-        setSugestoes(await buscarNoPhoton(texto, controle.signal))
+        setSugestoes(await buscarCidades(texto, controle.signal))
       } catch {
         if (!controle.signal.aborted) setSugestoes([])
       }
@@ -85,13 +92,13 @@ export function BuscaDeEndereco({ aoEscolher }: { aoEscolher: (ponto: Ponto) => 
     <>
       <S.Busca>
         <SoParaLeitor as="label" htmlFor={id}>
-          Buscar cidade ou endereço
+          Buscar cidade
         </SoParaLeitor>
         <Search size={tema.icone.busca} aria-hidden />
         <S.Entrada
           id={id}
           type="search"
-          placeholder="Buscar cidade ou endereço"
+          placeholder="Buscar cidade"
           autoComplete="off"
           value={texto}
           onChange={(evento) => setTexto(evento.target.value)}

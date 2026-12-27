@@ -130,10 +130,10 @@ O bot reconhece palavras-chave e números do menu; não usa modelo de linguagem.
 | Banco | MySQL 8 | Aiven |
 | Previsão | Open-Meteo (grátis, sem chave) | |
 | El Niño / La Niña | índice ONI da NOAA, atualizado todo dia 6 | |
-| Mapas | Leaflet, imagens de satélite da Esri, busca Photon e OpenStreetMap | sem chave |
+| Mapas | Leaflet, imagens de satélite da Esri, busca de cidade da Open-Meteo e município pelo OpenStreetMap | sem chave |
 | Bot | Evolution API, no Docker, exposta pelo ngrok | notebook da equipe |
 
-**Qualidade:** o site tem 198 testes automatizados e o backend, 55, entre eles as regras de aviso, o ciclo das culturas, o menu e os textos do bot e a escolha de lavoura pelo número. Senhas são guardadas com BCrypt, o login usa JWT, e cada pessoa só enxerga as próprias lavouras.
+**Qualidade:** o site tem 225 testes automatizados e o backend, 55, entre eles as regras de aviso, o ciclo das culturas, o menu e os textos do bot e a escolha de lavoura pelo número. Senhas são guardadas com BCrypt, o login usa JWT, e cada pessoa só enxerga as próprias lavouras.
 
 ---
 
@@ -176,7 +176,7 @@ Tudo o que muda em produção vem de variáveis de ambiente, descritas no [`.env
 ### Testes
 
 ```bash
-(cd src/frontend && npx vitest run)   # 198 testes, com a API de mentira
+(cd src/frontend && npx vitest run)   # 225 testes, com a API de mentira
 (cd src/backend && ./mvnw test)       # 55 testes; carregue o .env antes, porque um deles sobe a aplicação inteira
 ```
 

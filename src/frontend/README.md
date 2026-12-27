@@ -122,9 +122,8 @@ vencido.
 - **Sessão vencida:** um 401 com token apaga o token e volta para o login com o aviso.
 - **Nova lavoura:** no celular em dois passos, "Onde fica sua lavoura?" (o mapa) e "O que você
   plantou?" (o formulário); no computador, os dois lado a lado. O marcador fica parado no
-  meio e a pessoa arrasta o mapa; a busca usa o Photon, o município e a UF vêm do Nominatim (os dois com os dados do
-  OpenStreetMap), e
-  "Usar minha localização" usa o GPS do navegador.
+  meio e a pessoa arrasta o mapa; a busca de cidade usa a Open-Meteo, o município e a UF vêm do
+  Nominatim (dados do OpenStreetMap), e "Usar minha localização" usa o GPS do navegador.
 - A lista de culturas com busca (sem ligar para acento), a pergunta do café ("Desde quando a
   lavoura existe?") e o nome repetido (409) avisado embaixo do campo.
 
