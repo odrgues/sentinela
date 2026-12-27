@@ -1,0 +1,1100 @@
+[
+  {
+    "apelido": "Talhão Soja Norte",
+    "culturaId": 3,
+    "cidade": "Uberaba",
+    "uf": "MG",
+    "latitude": -19.7012,
+    "longitude": -47.8904,
+    "diasDesdeOPlantio": 34,
+    "areaHa": 48,
+    "previsao": [
+      {
+        "minC": 21,
+        "maxC": 35,
+        "chuvaMm": 0,
+        "codigo": 0
+      },
+      {
+        "minC": 21,
+        "maxC": 36,
+        "chuvaMm": 0,
+        "codigo": 0
+      },
+      {
+        "minC": 22,
+        "maxC": 37,
+        "chuvaMm": 0,
+        "codigo": 1
+      },
+      {
+        "minC": 22,
+        "maxC": 37,
+        "chuvaMm": 2,
+        "codigo": 0
+      },
+      {
+        "minC": 23,
+        "maxC": 36,
+        "chuvaMm": 4,
+        "codigo": 1
+      },
+      {
+        "minC": 22,
+        "maxC": 35,
+        "chuvaMm": 6,
+        "codigo": 3
+      },
+      {
+        "minC": 21,
+        "maxC": 34,
+        "chuvaMm": 0,
+        "codigo": 2
+      }
+    ],
+    "historico": [
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para soja.",
+        "diasAtras": 7
+      },
+      {
+        "tipo": "frio",
+        "severidade": "atencao",
+        "mensagem": "Semana mais fria que o ideal para soja: média de 18,5 °C, abaixo de 20 °C.",
+        "diasAtras": 14
+      },
+      {
+        "tipo": "calor",
+        "severidade": "atencao",
+        "mensagem": "Semana mais quente que o ideal para soja: média de 31,5 °C, acima de 30 °C.",
+        "diasAtras": 21
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para soja.",
+        "diasAtras": 28
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para soja.",
+        "diasAtras": 35
+      },
+      {
+        "tipo": "frio",
+        "severidade": "atencao",
+        "mensagem": "Semana mais fria que o ideal para soja: média de 17 °C, abaixo de 20 °C.",
+        "diasAtras": 42
+      }
+    ]
+  },
+  {
+    "apelido": "Milharal da Divisa",
+    "culturaId": 2,
+    "cidade": "Uberlândia",
+    "uf": "MG",
+    "latitude": -18.9731,
+    "longitude": -48.3517,
+    "diasDesdeOPlantio": 27,
+    "areaHa": 30,
+    "previsao": [
+      {
+        "minC": 19,
+        "maxC": 25,
+        "chuvaMm": 24,
+        "codigo": 61
+      },
+      {
+        "minC": 19,
+        "maxC": 26,
+        "chuvaMm": 30,
+        "codigo": 61
+      },
+      {
+        "minC": 20,
+        "maxC": 27,
+        "chuvaMm": 8,
+        "codigo": 3
+      },
+      {
+        "minC": 19,
+        "maxC": 28,
+        "chuvaMm": 4,
+        "codigo": 2
+      },
+      {
+        "minC": 19,
+        "maxC": 29,
+        "chuvaMm": 10,
+        "codigo": 61
+      },
+      {
+        "minC": 20,
+        "maxC": 29,
+        "chuvaMm": 9,
+        "codigo": 61
+      },
+      {
+        "minC": 19,
+        "maxC": 28,
+        "chuvaMm": 3,
+        "codigo": 1
+      }
+    ],
+    "historico": [
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para milho.",
+        "diasAtras": 7
+      },
+      {
+        "tipo": "deficit_hidrico",
+        "severidade": "atencao",
+        "mensagem": "Pouca chuva: só 19,4 mm previstos na semana. O mínimo para milho é 29,4 mm.",
+        "diasAtras": 14
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para milho.",
+        "diasAtras": 21
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para milho.",
+        "diasAtras": 28
+      },
+      {
+        "tipo": "deficit_hidrico",
+        "severidade": "atencao",
+        "mensagem": "Pouca chuva: só 20,4 mm previstos na semana. O mínimo para milho é 29,4 mm.",
+        "diasAtras": 35
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para milho.",
+        "diasAtras": 42
+      }
+    ]
+  },
+  {
+    "apelido": "Fazenda Cerrado 2",
+    "culturaId": 3,
+    "cidade": "Rio Verde",
+    "uf": "GO",
+    "latitude": -17.8342,
+    "longitude": -50.9713,
+    "diasDesdeOPlantio": 52,
+    "areaHa": 120,
+    "previsao": [
+      {
+        "minC": 20,
+        "maxC": 29,
+        "chuvaMm": 6,
+        "codigo": 61
+      },
+      {
+        "minC": 20,
+        "maxC": 30,
+        "chuvaMm": 2,
+        "codigo": 1
+      },
+      {
+        "minC": 21,
+        "maxC": 31,
+        "chuvaMm": 0,
+        "codigo": 0
+      },
+      {
+        "minC": 20,
+        "maxC": 30,
+        "chuvaMm": 8,
+        "codigo": 61
+      },
+      {
+        "minC": 21,
+        "maxC": 32,
+        "chuvaMm": 10,
+        "codigo": 61
+      },
+      {
+        "minC": 20,
+        "maxC": 31,
+        "chuvaMm": 4,
+        "codigo": 3
+      },
+      {
+        "minC": 21,
+        "maxC": 30,
+        "chuvaMm": 3,
+        "codigo": 1
+      }
+    ],
+    "historico": [
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para soja.",
+        "diasAtras": 7
+      },
+      {
+        "tipo": "calor",
+        "severidade": "atencao",
+        "mensagem": "Semana mais quente que o ideal para soja: média de 31,5 °C, acima de 30 °C.",
+        "diasAtras": 14
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para soja.",
+        "diasAtras": 21
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para soja.",
+        "diasAtras": 28
+      },
+      {
+        "tipo": "deficit_hidrico",
+        "severidade": "atencao",
+        "mensagem": "Pouca chuva: só 15,5 mm previstos na semana. O mínimo para soja é 26,5 mm.",
+        "diasAtras": 35
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para soja.",
+        "diasAtras": 42
+      }
+    ]
+  },
+  {
+    "apelido": "Algodão do Oeste",
+    "culturaId": 5,
+    "cidade": "Luís Eduardo Magalhães",
+    "uf": "BA",
+    "latitude": -12.1418,
+    "longitude": -45.8436,
+    "diasDesdeOPlantio": 39,
+    "areaHa": 210,
+    "previsao": [
+      {
+        "minC": 21,
+        "maxC": 33,
+        "chuvaMm": 0,
+        "codigo": 0
+      },
+      {
+        "minC": 22,
+        "maxC": 34,
+        "chuvaMm": 0,
+        "codigo": 0
+      },
+      {
+        "minC": 21,
+        "maxC": 35,
+        "chuvaMm": 1,
+        "codigo": 1
+      },
+      {
+        "minC": 22,
+        "maxC": 36,
+        "chuvaMm": 0,
+        "codigo": 0
+      },
+      {
+        "minC": 23,
+        "maxC": 36,
+        "chuvaMm": 3,
+        "codigo": 2
+      },
+      {
+        "minC": 22,
+        "maxC": 35,
+        "chuvaMm": 0,
+        "codigo": 0
+      },
+      {
+        "minC": 21,
+        "maxC": 34,
+        "chuvaMm": 2,
+        "codigo": 3
+      }
+    ],
+    "historico": [
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para algodão.",
+        "diasAtras": 7
+      },
+      {
+        "tipo": "deficit_hidrico",
+        "severidade": "atencao",
+        "mensagem": "Pouca chuva: só 13,2 mm previstos na semana. O mínimo para algodão é 27,2 mm.",
+        "diasAtras": 14
+      },
+      {
+        "tipo": "frio",
+        "severidade": "atencao",
+        "mensagem": "Semana mais fria que o ideal para algodão: média de 18,5 °C, abaixo de 20 °C.",
+        "diasAtras": 21
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para algodão.",
+        "diasAtras": 28
+      },
+      {
+        "tipo": "calor",
+        "severidade": "atencao",
+        "mensagem": "Semana mais quente que o ideal para algodão: média de 32 °C, acima de 30 °C.",
+        "diasAtras": 35
+      },
+      {
+        "tipo": "calor",
+        "severidade": "atencao",
+        "mensagem": "Semana mais quente que o ideal para algodão: média de 31,5 °C, acima de 30 °C.",
+        "diasAtras": 42
+      }
+    ]
+  },
+  {
+    "apelido": "Feijão da Serra",
+    "culturaId": 1,
+    "cidade": "Guarapuava",
+    "uf": "PR",
+    "latitude": -25.4203,
+    "longitude": -51.5127,
+    "diasDesdeOPlantio": 31,
+    "areaHa": 16,
+    "previsao": [
+      {
+        "minC": 12,
+        "maxC": 17,
+        "chuvaMm": 3,
+        "codigo": 3
+      },
+      {
+        "minC": 8,
+        "maxC": 16,
+        "chuvaMm": 8,
+        "codigo": 61
+      },
+      {
+        "minC": 9,
+        "maxC": 18,
+        "chuvaMm": 12,
+        "codigo": 61
+      },
+      {
+        "minC": 12,
+        "maxC": 20,
+        "chuvaMm": 6,
+        "codigo": 3
+      },
+      {
+        "minC": 13,
+        "maxC": 21,
+        "chuvaMm": 0,
+        "codigo": 1
+      },
+      {
+        "minC": 13,
+        "maxC": 22,
+        "chuvaMm": 4,
+        "codigo": 2
+      },
+      {
+        "minC": 12,
+        "maxC": 20,
+        "chuvaMm": 7,
+        "codigo": 3
+      }
+    ],
+    "historico": [
+      {
+        "tipo": "frio",
+        "severidade": "atencao",
+        "mensagem": "Semana mais fria que o ideal para feijão: média de 15 °C, abaixo de 18 °C.",
+        "diasAtras": 7
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para feijão.",
+        "diasAtras": 14
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para feijão.",
+        "diasAtras": 21
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para feijão.",
+        "diasAtras": 28
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para feijão.",
+        "diasAtras": 35
+      },
+      {
+        "tipo": "chuva_excessiva",
+        "severidade": "atencao",
+        "mensagem": "Chuva demais: 65 mm previstos na semana. O máximo para feijão é 45 mm.",
+        "diasAtras": 42
+      }
+    ]
+  },
+  {
+    "apelido": "Trigal de Passo Fundo",
+    "culturaId": 7,
+    "cidade": "Passo Fundo",
+    "uf": "RS",
+    "latitude": -28.3094,
+    "longitude": -52.4581,
+    "diasDesdeOPlantio": 96,
+    "areaHa": 35,
+    "previsao": [
+      {
+        "minC": 6,
+        "maxC": 17,
+        "chuvaMm": 2,
+        "codigo": 3
+      },
+      {
+        "minC": 5,
+        "maxC": 18,
+        "chuvaMm": 0,
+        "codigo": 1
+      },
+      {
+        "minC": 3,
+        "maxC": 19,
+        "chuvaMm": 0,
+        "codigo": 0
+      },
+      {
+        "minC": 4,
+        "maxC": 21,
+        "chuvaMm": 0,
+        "codigo": 0
+      },
+      {
+        "minC": 7,
+        "maxC": 22,
+        "chuvaMm": 5,
+        "codigo": 3
+      },
+      {
+        "minC": 8,
+        "maxC": 23,
+        "chuvaMm": 12,
+        "codigo": 61
+      },
+      {
+        "minC": 9,
+        "maxC": 24,
+        "chuvaMm": 3,
+        "codigo": 3
+      }
+    ],
+    "historico": [
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para trigo.",
+        "diasAtras": 7
+      },
+      {
+        "tipo": "calor",
+        "severidade": "atencao",
+        "mensagem": "Semana mais quente que o ideal para trigo: média de 27 °C, acima de 25 °C.",
+        "diasAtras": 14
+      },
+      {
+        "tipo": "frio",
+        "severidade": "atencao",
+        "mensagem": "Semana mais fria que o ideal para trigo: média de 14 °C, abaixo de 15 °C.",
+        "diasAtras": 21
+      },
+      {
+        "tipo": "calor",
+        "severidade": "atencao",
+        "mensagem": "Semana mais quente que o ideal para trigo: média de 27,5 °C, acima de 25 °C.",
+        "diasAtras": 28
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para trigo.",
+        "diasAtras": 35
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para trigo.",
+        "diasAtras": 42
+      }
+    ]
+  },
+  {
+    "apelido": "Café do Cerrado Mineiro",
+    "culturaId": 9,
+    "cidade": "Patrocínio",
+    "uf": "MG",
+    "latitude": -18.9817,
+    "longitude": -47.0348,
+    "diasDesdeOPlantio": 1500,
+    "areaHa": 22,
+    "previsao": [
+      {
+        "minC": 18,
+        "maxC": 27,
+        "chuvaMm": 6,
+        "codigo": 61
+      },
+      {
+        "minC": 19,
+        "maxC": 26,
+        "chuvaMm": 4,
+        "codigo": 3
+      },
+      {
+        "minC": 18,
+        "maxC": 28,
+        "chuvaMm": 3,
+        "codigo": 2
+      },
+      {
+        "minC": 19,
+        "maxC": 29,
+        "chuvaMm": 7,
+        "codigo": 61
+      },
+      {
+        "minC": 19,
+        "maxC": 29,
+        "chuvaMm": 2,
+        "codigo": 1
+      },
+      {
+        "minC": 19,
+        "maxC": 30,
+        "chuvaMm": 5,
+        "codigo": 61
+      },
+      {
+        "minC": 19,
+        "maxC": 30,
+        "chuvaMm": 3,
+        "codigo": 3
+      }
+    ],
+    "historico": [
+      {
+        "tipo": "chuva_excessiva",
+        "severidade": "atencao",
+        "mensagem": "Chuva demais: 42,5 mm previstos na semana. O máximo para café é 34,5 mm.",
+        "diasAtras": 7
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para café.",
+        "diasAtras": 14
+      },
+      {
+        "tipo": "deficit_hidrico",
+        "severidade": "atencao",
+        "mensagem": "Pouca chuva: só 4 mm previstos na semana. O mínimo para café é 23 mm.",
+        "diasAtras": 21
+      },
+      {
+        "tipo": "chuva_excessiva",
+        "severidade": "atencao",
+        "mensagem": "Chuva demais: 48,5 mm previstos na semana. O máximo para café é 34,5 mm.",
+        "diasAtras": 28
+      },
+      {
+        "tipo": "deficit_hidrico",
+        "severidade": "atencao",
+        "mensagem": "Pouca chuva: só 11 mm previstos na semana. O mínimo para café é 23 mm.",
+        "diasAtras": 35
+      }
+    ]
+  },
+  {
+    "apelido": "Canavial Ribeirão",
+    "culturaId": 4,
+    "cidade": "Ribeirão Preto",
+    "uf": "SP",
+    "latitude": -21.2306,
+    "longitude": -47.8712,
+    "diasDesdeOPlantio": 197,
+    "areaHa": 85,
+    "previsao": [
+      {
+        "minC": 21,
+        "maxC": 31,
+        "chuvaMm": 4,
+        "codigo": 3
+      },
+      {
+        "minC": 21,
+        "maxC": 32,
+        "chuvaMm": 0,
+        "codigo": 0
+      },
+      {
+        "minC": 22,
+        "maxC": 33,
+        "chuvaMm": 0,
+        "codigo": 1
+      },
+      {
+        "minC": 22,
+        "maxC": 32,
+        "chuvaMm": 2,
+        "codigo": 2
+      },
+      {
+        "minC": 22,
+        "maxC": 31,
+        "chuvaMm": 0,
+        "codigo": 1
+      },
+      {
+        "minC": 21,
+        "maxC": 30,
+        "chuvaMm": 8,
+        "codigo": 61
+      },
+      {
+        "minC": 21,
+        "maxC": 30,
+        "chuvaMm": 3,
+        "codigo": 3
+      }
+    ],
+    "historico": [
+      {
+        "tipo": "calor",
+        "severidade": "atencao",
+        "mensagem": "Semana mais quente que o ideal para cana-de-açúcar: média de 31,5 °C, acima de 30 °C.",
+        "diasAtras": 7
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para cana-de-açúcar.",
+        "diasAtras": 14
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para cana-de-açúcar.",
+        "diasAtras": 21
+      },
+      {
+        "tipo": "chuva_excessiva",
+        "severidade": "atencao",
+        "mensagem": "Chuva demais: 54,4 mm previstos na semana. O máximo para cana-de-açúcar é 38,4 mm.",
+        "diasAtras": 28
+      },
+      {
+        "tipo": "frio",
+        "severidade": "atencao",
+        "mensagem": "Semana mais fria que o ideal para cana-de-açúcar: média de 19 °C, abaixo de 22 °C.",
+        "diasAtras": 35
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para cana-de-açúcar.",
+        "diasAtras": 42
+      }
+    ]
+  },
+  {
+    "apelido": "Estufa de Morango",
+    "culturaId": 12,
+    "cidade": "Campos do Jordão",
+    "uf": "SP",
+    "latitude": -22.7189,
+    "longitude": -45.5702,
+    "diasDesdeOPlantio": 88,
+    "areaHa": 0.4,
+    "previsao": [
+      {
+        "minC": 11,
+        "maxC": 21,
+        "chuvaMm": 12,
+        "codigo": 61
+      },
+      {
+        "minC": 12,
+        "maxC": 22,
+        "chuvaMm": 18,
+        "codigo": 61
+      },
+      {
+        "minC": 12,
+        "maxC": 23,
+        "chuvaMm": 6,
+        "codigo": 3
+      },
+      {
+        "minC": 13,
+        "maxC": 22,
+        "chuvaMm": 9,
+        "codigo": 61
+      },
+      {
+        "minC": 12,
+        "maxC": 23,
+        "chuvaMm": 4,
+        "codigo": 3
+      },
+      {
+        "minC": 11,
+        "maxC": 22,
+        "chuvaMm": 10,
+        "codigo": 61
+      },
+      {
+        "minC": 12,
+        "maxC": 21,
+        "chuvaMm": 5,
+        "codigo": 3
+      }
+    ],
+    "historico": [
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para morango.",
+        "diasAtras": 7
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para morango.",
+        "diasAtras": 14
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para morango.",
+        "diasAtras": 21
+      },
+      {
+        "tipo": "chuva_excessiva",
+        "severidade": "atencao",
+        "mensagem": "Chuva demais: 49 mm previstos na semana. O máximo para morango é 23 mm.",
+        "diasAtras": 28
+      },
+      {
+        "tipo": "frio",
+        "severidade": "atencao",
+        "mensagem": "Semana mais fria que o ideal para morango: média de 12 °C, abaixo de 15 °C.",
+        "diasAtras": 35
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para morango.",
+        "diasAtras": 42
+      }
+    ]
+  },
+  {
+    "apelido": "Tomate de Atibaia",
+    "culturaId": 14,
+    "cidade": "Atibaia",
+    "uf": "SP",
+    "latitude": -23.1436,
+    "longitude": -46.5821,
+    "diasDesdeOPlantio": 58,
+    "areaHa": 1.5,
+    "previsao": [
+      {
+        "minC": 17,
+        "maxC": 26,
+        "chuvaMm": 4,
+        "codigo": 3
+      },
+      {
+        "minC": 18,
+        "maxC": 27,
+        "chuvaMm": 2,
+        "codigo": 3
+      },
+      {
+        "minC": 18,
+        "maxC": 27,
+        "chuvaMm": 8,
+        "codigo": 61
+      },
+      {
+        "minC": 17,
+        "maxC": 26,
+        "chuvaMm": 6,
+        "codigo": 61
+      },
+      {
+        "minC": 18,
+        "maxC": 28,
+        "chuvaMm": 3,
+        "codigo": 3
+      },
+      {
+        "minC": 19,
+        "maxC": 28,
+        "chuvaMm": 5,
+        "codigo": 2
+      },
+      {
+        "minC": 18,
+        "maxC": 27,
+        "chuvaMm": 4,
+        "codigo": 3
+      }
+    ],
+    "historico": [
+      {
+        "tipo": "deficit_hidrico",
+        "severidade": "atencao",
+        "mensagem": "Pouca chuva: só 10,2 mm previstos na semana. O mínimo para tomate é 18,2 mm.",
+        "diasAtras": 7
+      },
+      {
+        "tipo": "frio",
+        "severidade": "atencao",
+        "mensagem": "Semana mais fria que o ideal para tomate: média de 15 °C, abaixo de 18 °C.",
+        "diasAtras": 14
+      },
+      {
+        "tipo": "calor",
+        "severidade": "atencao",
+        "mensagem": "Semana mais quente que o ideal para tomate: média de 26,5 °C, acima de 25 °C.",
+        "diasAtras": 21
+      },
+      {
+        "tipo": "calor",
+        "severidade": "atencao",
+        "mensagem": "Semana mais quente que o ideal para tomate: média de 27,5 °C, acima de 25 °C.",
+        "diasAtras": 28
+      },
+      {
+        "tipo": "calor",
+        "severidade": "atencao",
+        "mensagem": "Semana mais quente que o ideal para tomate: média de 27,5 °C, acima de 25 °C.",
+        "diasAtras": 35
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para tomate.",
+        "diasAtras": 42
+      }
+    ]
+  },
+  {
+    "apelido": "Horta Hidropônica",
+    "culturaId": 16,
+    "cidade": "Jundiaí",
+    "uf": "SP",
+    "latitude": -23.2114,
+    "longitude": -46.9318,
+    "diasDesdeOPlantio": 24,
+    "areaHa": 0.2,
+    "previsao": [
+      {
+        "minC": 19,
+        "maxC": 31,
+        "chuvaMm": 3,
+        "codigo": 1
+      },
+      {
+        "minC": 20,
+        "maxC": 33,
+        "chuvaMm": 0,
+        "codigo": 0
+      },
+      {
+        "minC": 19,
+        "maxC": 32,
+        "chuvaMm": 5,
+        "codigo": 61
+      },
+      {
+        "minC": 20,
+        "maxC": 34,
+        "chuvaMm": 0,
+        "codigo": 0
+      },
+      {
+        "minC": 21,
+        "maxC": 33,
+        "chuvaMm": 4,
+        "codigo": 3
+      },
+      {
+        "minC": 20,
+        "maxC": 32,
+        "chuvaMm": 2,
+        "codigo": 1
+      },
+      {
+        "minC": 20,
+        "maxC": 33,
+        "chuvaMm": 6,
+        "codigo": 61
+      }
+    ],
+    "historico": [
+      {
+        "tipo": "frio",
+        "severidade": "atencao",
+        "mensagem": "Semana mais fria que o ideal para alface: média de 12 °C, abaixo de 15 °C.",
+        "diasAtras": 7
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para alface.",
+        "diasAtras": 14
+      },
+      {
+        "tipo": "deficit_hidrico",
+        "severidade": "atencao",
+        "mensagem": "Pouca chuva: só 7 mm previstos na semana. O mínimo para alface é 20 mm.",
+        "diasAtras": 21
+      },
+      {
+        "tipo": "deficit_hidrico",
+        "severidade": "atencao",
+        "mensagem": "Pouca chuva: só 9 mm previstos na semana. O mínimo para alface é 20 mm.",
+        "diasAtras": 28
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para alface.",
+        "diasAtras": 35
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para alface.",
+        "diasAtras": 42
+      }
+    ]
+  },
+  {
+    "apelido": "Bananal do Vale",
+    "culturaId": 10,
+    "cidade": "Registro",
+    "uf": "SP",
+    "latitude": -24.5127,
+    "longitude": -47.8593,
+    "diasDesdeOPlantio": 320,
+    "areaHa": 9,
+    "previsao": [
+      {
+        "minC": 19,
+        "maxC": 28,
+        "chuvaMm": 14,
+        "codigo": 61
+      },
+      {
+        "minC": 18,
+        "maxC": 27,
+        "chuvaMm": 9,
+        "codigo": 61
+      },
+      {
+        "minC": 19,
+        "maxC": 29,
+        "chuvaMm": 12,
+        "codigo": 3
+      },
+      {
+        "minC": 20,
+        "maxC": 30,
+        "chuvaMm": 6,
+        "codigo": 61
+      },
+      {
+        "minC": 20,
+        "maxC": 31,
+        "chuvaMm": 8,
+        "codigo": 3
+      },
+      {
+        "minC": 21,
+        "maxC": 32,
+        "chuvaMm": 3,
+        "codigo": 1
+      },
+      {
+        "minC": 20,
+        "maxC": 30,
+        "chuvaMm": 5,
+        "codigo": 61
+      }
+    ],
+    "historico": [
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para banana.",
+        "diasAtras": 7
+      },
+      {
+        "tipo": "deficit_hidrico",
+        "severidade": "atencao",
+        "mensagem": "Pouca chuva: só 6,1 mm previstos na semana. O mínimo para banana é 23,1 mm.",
+        "diasAtras": 14
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para banana.",
+        "diasAtras": 21
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para banana.",
+        "diasAtras": 28
+      },
+      {
+        "tipo": "chuva_excessiva",
+        "severidade": "atencao",
+        "mensagem": "Chuva demais: 73,5 mm previstos na semana. O máximo para banana é 41,5 mm.",
+        "diasAtras": 35
+      },
+      {
+        "tipo": "favoravel",
+        "severidade": "info",
+        "mensagem": "Tudo certo esta semana: chuva e temperatura dentro do ideal para banana.",
+        "diasAtras": 42
+      }
+    ]
+  }
+]

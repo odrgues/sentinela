@@ -2,7 +2,7 @@ import { useState, type FormEvent } from 'react'
 import { Link, useLocation } from 'react-router'
 import { erroGeral } from '../../shared/api/erros'
 import { AvisoDeErro } from '../../shared/ui/AvisoDeErro'
-import { Botao } from '../../shared/ui/Botao'
+import { Botao, BotaoLink } from '../../shared/ui/Botao'
 import { Campo } from '../../shared/ui/Campo'
 import { Mensagem } from '../../shared/ui/Mensagem'
 import { SoParaLeitor } from '../../shared/ui/SoParaLeitor'
@@ -80,6 +80,10 @@ export function Entrar() {
         <Botao type="submit" disabled={entrar.isPending}>
           {entrar.isPending ? 'Entrando…' : 'Entrar'}
         </Botao>
+        {/* Sem transição: a rota só redireciona para o painel, e o navegador cortaria a animação. */}
+        <BotaoLink variante="contorno" to="/demonstracao" viewTransition={false}>
+          Ver demonstração
+        </BotaoLink>
         <S.Rodape>
           <Link to="/cadastro">Criar conta</Link>
         </S.Rodape>

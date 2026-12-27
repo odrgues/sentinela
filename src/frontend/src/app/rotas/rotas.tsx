@@ -12,6 +12,7 @@ import { Casca } from '../../shared/layout/Casca'
 import { SoQuemEntrou, SoQuemNaoEntrou } from './guardas'
 import { ErroNaTela } from './ErroNaTela'
 import { NaoEncontrada } from './NaoEncontrada'
+import { Demonstracao } from './Demonstracao'
 
 // Uma rota por tela do canvas. A tela chama de "lavoura" o que a API chama de "cultivo".
 export const rotas: RouteObject[] = [
@@ -24,6 +25,8 @@ export const rotas: RouteObject[] = [
       { path: '/esqueci-senha', element: <EsqueciSenha /> },
     ],
   },
+  // O link do portfólio: entra direto no painel, com dados de exemplo e sem servidor.
+  { path: '/demonstracao', element: <Demonstracao /> },
   // O link do e-mail abre mesmo com alguém logado: "Trocar minha senha" passa por aqui.
   { path: '/nova-senha', element: <NovaSenha /> },
   {

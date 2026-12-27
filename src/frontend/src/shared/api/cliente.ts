@@ -1,5 +1,5 @@
 import { ErroApi, MENSAGENS, erroDaResposta } from './erros'
-import { encerrarSessaoVencida, lerToken } from './sessao'
+import { encerrarSessaoVencida, lerToken, naDemonstracao } from './sessao'
 
 export type Parametros = Record<string, string | number | undefined>
 
@@ -23,6 +23,14 @@ export function enderecoDaApi(caminho: string, parametros: Parametros = {}) {
   return texto ? `${base}/api/${caminho}?${texto}` : `${base}/api/${caminho}`
 }
 
+// O módulo só é baixado aqui, então quem usa o site de verdade não carrega os dados de exemplo.
+async function responderNaDemonstracao(caminho: string, opcoes: Opcoes) {
+  const { responder } = await import('../../demonstracao/servidor')
+  const { metodo = 'GET', corpo, parametros } = opcoes
+  const { search } = new URL(enderecoDaApi(caminho, parametros), window.location.origin)
+  return responder({ metodo, caminho, corpo, parametros: new URLSearchParams(search) })
+}
+
 // O único lugar que chama a API. Põe o token, manda o corpo em JSON e
 // transforma qualquer falha num ErroApi com a mensagem pronta para a pessoa.
 export async function chamarApi<T>(caminho: string, opcoes: Opcoes = {}): Promise<T> {
@@ -34,11 +42,13 @@ export async function chamarApi<T>(caminho: string, opcoes: Opcoes = {}): Promis
 
   let resposta: Response
   try {
-    resposta = await fetch(enderecoDaApi(caminho, parametros), {
-      method: metodo,
-      headers: cabecalhos,
-      body: corpo === undefined ? undefined : JSON.stringify(corpo),
-    })
+    resposta = naDemonstracao()
+      ? await responderNaDemonstracao(caminho, opcoes)
+      : await fetch(enderecoDaApi(caminho, parametros), {
+          method: metodo,
+          headers: cabecalhos,
+          body: corpo === undefined ? undefined : JSON.stringify(corpo),
+        })
   } catch {
     throw new ErroApi(MENSAGENS.semConexao, null)
   }

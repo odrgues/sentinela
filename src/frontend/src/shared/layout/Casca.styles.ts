@@ -66,6 +66,14 @@ export const Menu = styled.nav`
   padding: 0 ${({ theme }) => theme.espaco[2]};
 `
 
+export const Demonstracao = styled.span`
+  ${pilula}
+  padding: 0 ${({ theme }) => theme.espaco[8]};
+  font-size: ${({ theme }) => theme.fonte.tamanho.pequeno};
+  font-weight: ${({ theme }) => theme.fonte.peso.forte};
+  color: ${({ theme }) => theme.cores.texto.secundario};
+`
+
 export const ItemDoMenu = styled(NavLink)`
   padding: ${({ theme }) => theme.espaco[4]} ${({ theme }) => theme.espaco[8]};
   border-radius: ${({ theme }) => theme.raio.pilula};

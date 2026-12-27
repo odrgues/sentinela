@@ -26,6 +26,18 @@ export function apagarToken() {
   }
 }
 
+// Quem entra pela demonstração tem este token no lugar do JWT: a chamarApi responde com os dados
+// de exemplo (src/demonstracao), sem falar com o servidor. Sair apaga o token e volta ao normal.
+const TOKEN_DA_DEMONSTRACAO = 'demonstracao'
+
+export function entrarNaDemonstracao() {
+  guardarToken(TOKEN_DA_DEMONSTRACAO)
+}
+
+export function naDemonstracao() {
+  return lerToken() === TOKEN_DA_DEMONSTRACAO
+}
+
 // Avisa a casca que o token venceu, para ela levar a pessoa de volta ao login.
 export const SESSAO_VENCIDA = 'sentinela:sessao-vencida'
 

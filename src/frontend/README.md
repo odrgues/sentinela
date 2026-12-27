@@ -32,6 +32,20 @@ No build de produção, a API fica em outro endereço, que vem da variável `VIT
 VITE_API_URL=https://endereco-da-api npm run build
 ```
 
+## Demonstração
+
+`/demonstracao` (ou o botão "Ver demonstração" do login) abre o painel com 12 lavouras de exemplo,
+sem conta e sem backend. É o endereço para mostrar o projeto quando a API está desligada.
+
+- Quem entra por ali recebe o token `demonstracao`, e a `chamarApi` responde com
+  `src/demonstracao/servidor.ts` em vez de chamar a API. Sair volta ao normal.
+- Dá para cadastrar, editar, colher e excluir. As mudanças ficam na aba do navegador
+  (`sessionStorage`) e somem ao fechar.
+- As 12 lavouras têm previsão fixa. A lavoura cadastrada na hora usa a previsão real do ponto, da
+  Open-Meteo.
+- Culturas, textos e lavouras (`src/demonstracao/dados`) saíram dos seeds de `database/seeds`, e
+  `regras.ts` repete as regras do backend. Mudou lá, muda aqui.
+
 ## Pastas
 
 ```
@@ -43,6 +57,7 @@ src/
     api/         o cliente da API, os erros, o token e os hooks que mais de uma tela usa
   features/
     <tela>/      a página, os componentes e os testes daquela tela
+  demonstracao/  os dados e as regras do modo demonstração
   mocks/         respostas de mentira no formato exato da API
   test/          o setup dos testes e o abrirApp
 ```

@@ -4,7 +4,7 @@ import { useEffect, type ReactNode } from 'react'
 import { Outlet, useLocation, useMatch, useNavigate, useSearchParams } from 'react-router'
 import { useTheme } from 'styled-components'
 import { MENSAGENS } from '../api/erros'
-import { SESSAO_VENCIDA } from '../api/sessao'
+import { SESSAO_VENCIDA, naDemonstracao } from '../api/sessao'
 import { useUsuario } from '../api/useUsuario'
 import { Logo } from '../ui/Logo'
 import * as S from './Casca.styles'
@@ -35,6 +35,7 @@ function BarraDoTopo({ contaAberta }: { contaAberta: boolean }) {
           </S.ItemDoMenu>
           <S.ItemDoMenu to="/lavouras/nova">Nova lavoura</S.ItemDoMenu>
         </S.Menu>
+        {naDemonstracao() && <S.Demonstracao>Dados de exemplo</S.Demonstracao>}
       </S.Esquerda>
       {/* A conta abre por cima da página em que a pessoa está (?conta no endereço), com a própria
           animação: sem a transição de página. */}
