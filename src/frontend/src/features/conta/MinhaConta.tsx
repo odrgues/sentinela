@@ -12,6 +12,7 @@ import { createPortal } from 'react-dom'
 import { useLocation, useNavigate } from 'react-router'
 import { useTheme } from 'styled-components'
 import { erroGeral, erroPassageiro } from '../../shared/api/erros'
+import { soDemonstracao } from '../../shared/api/sessao'
 import type { Usuario } from '../../shared/api/tipos/usuario'
 import { useUsuario } from '../../shared/api/useUsuario'
 import { telefone } from '../../shared/formato/telefone'
@@ -32,6 +33,8 @@ function Conta({ usuario }: { usuario: Usuario }) {
   const salvarAvisos = useSalvarConta()
   const trocarSenha = usePedirTrocaDeSenha()
   const sair = useSair()
+  // Sem login no site, não há de onde sair, senha para trocar nem conta para excluir.
+  const comLogin = !soDemonstracao()
   const [nome, setNome] = useState(usuario.nome)
   const [whatsapp, setWhatsapp] = useState(telefone(usuario.whatsappNumero))
   const [avisos, setAvisos] = useState(usuario.avisosWhatsapp ?? true)
@@ -130,23 +133,25 @@ function Conta({ usuario }: { usuario: Usuario }) {
           <Botao type="submit" disabled={salvar.isPending}>
             {salvar.isPending ? 'Salvando…' : 'Salvar'}
           </Botao>
-          {linkDaSenha}
+          {comLogin && linkDaSenha}
         </S.LinhaDosBotoes>
       </S.Formulario>
 
-      <S.Rodape>
-        <Botao variante="neutro" onClick={sair}>
-          <LogOut size={tema.icone.selo} aria-hidden />
-          &nbsp;Sair
-        </Botao>
-        <ExcluirConta
-          abrir={(abrirConfirmacao) => (
-            <S.Excluir type="button" onClick={abrirConfirmacao}>
-              Excluir minha conta
-            </S.Excluir>
-          )}
-        />
-      </S.Rodape>
+      {comLogin && (
+        <S.Rodape>
+          <Botao variante="neutro" onClick={sair}>
+            <LogOut size={tema.icone.selo} aria-hidden />
+            &nbsp;Sair
+          </Botao>
+          <ExcluirConta
+            abrir={(abrirConfirmacao) => (
+              <S.Excluir type="button" onClick={abrirConfirmacao}>
+                Excluir minha conta
+              </S.Excluir>
+            )}
+          />
+        </S.Rodape>
+      )}
     </>
   )
 }

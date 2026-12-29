@@ -9,7 +9,7 @@
 Trabalho da disciplina **Projetos Integrados 2 (VIA231)**, Uniube, 2026/2.
 Equipe: **Jessica Rodrigues** e **Larissa Miuki**.
 
-**Site no ar:** https://sentinela-sepia.vercel.app
+**Site no ar:** https://sentinela-sepia.vercel.app (abre direto no painel, com dados de exemplo; a API está desligada desde o fim da disciplina)
 **Situação:** concluído e apresentado em 18/11/2026. A gestão do projeto (termo de abertura, cronograma e atas) está em [`docs/`](#gestão-do-projeto).
 
 ![Painel do Sentinela, com o mapa de satélite e as lavouras por nível de aviso](docs/imagens/03-painel.jpg)

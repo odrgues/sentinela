@@ -9,7 +9,7 @@ import { EditarLavoura } from '../../features/lavoura/EditarLavoura'
 import { NovaLavoura } from '../../features/lavoura/NovaLavoura'
 import { Painel } from '../../features/painel/Painel'
 import { Casca } from '../../shared/layout/Casca'
-import { SoQuemEntrou, SoQuemNaoEntrou } from './guardas'
+import { SoComServidor, SoQuemEntrou, SoQuemNaoEntrou } from './guardas'
 import { ErroNaTela } from './ErroNaTela'
 import { NaoEncontrada } from './NaoEncontrada'
 import { Demonstracao } from './Demonstracao'
@@ -28,7 +28,7 @@ export const rotas: RouteObject[] = [
   // O link do portfólio: entra direto no painel, com dados de exemplo e sem servidor.
   { path: '/demonstracao', element: <Demonstracao /> },
   // O link do e-mail abre mesmo com alguém logado: "Trocar minha senha" passa por aqui.
-  { path: '/nova-senha', element: <NovaSenha /> },
+  { element: <SoComServidor />, children: [{ path: '/nova-senha', element: <NovaSenha /> }] },
   {
     element: <SoQuemEntrou />,
     children: [

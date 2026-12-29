@@ -37,6 +37,9 @@ VITE_API_URL=https://endereco-da-api npm run build
 `/demonstracao` (ou o botão "Ver demonstração" do login) abre o painel com 12 lavouras de exemplo,
 sem conta e sem backend. É o endereço para mostrar o projeto quando a API está desligada.
 
+- **O site publicado é só a demonstração**, porque a API está desligada: qualquer endereço de acesso
+  abre o painel, e a conta não tem Sair, trocar senha nem excluir. Quem liga isso é o
+  `VITE_SO_DEMONSTRACAO=ligada` do `.env.production`. Com a API no ar, troque por `desligada`.
 - Quem entra por ali recebe o token `demonstracao`, e a `chamarApi` responde com
   `src/demonstracao/servidor.ts` em vez de chamar a API. Sair volta ao normal.
 - Dá para cadastrar, editar, colher e excluir. As mudanças ficam na aba do navegador

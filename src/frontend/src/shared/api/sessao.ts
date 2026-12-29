@@ -35,7 +35,16 @@ export function entrarNaDemonstracao() {
 }
 
 export function naDemonstracao() {
+  return soDemonstracao() || temTokenDaDemonstracao()
+}
+
+export function temTokenDaDemonstracao() {
   return lerToken() === TOKEN_DA_DEMONSTRACAO
+}
+
+// Com a API desligada, o site publicado é só a demonstração: abre no painel e não tem login.
+export function soDemonstracao() {
+  return import.meta.env.VITE_SO_DEMONSTRACAO === 'ligada'
 }
 
 // Avisa a casca que o token venceu, para ela levar a pessoa de volta ao login.
