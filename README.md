@@ -75,39 +75,14 @@ Um canal de **consulta**: o produtor pergunta e o sistema responde com os dados 
 - **Respeita a chave** "Receber avisos automáticos" de Minha conta.
 - A **Evolution API** (um WhatsApp Web automatizado, conectado por QR Code) roda no Docker e recebe e envia as mensagens. O backend recebe cada mensagem por webhook. Ela roda no notebook da equipe: com ele desligado, o bot não responde, mas o site e a API continuam no ar.
 
-Como as respostas chegam:
+Como a conversa acontece:
 
-```
-👋 Olá, Marcos!
-Sou o assistente do Sentinela.
-
-O que você quer ver? Responda com o número:
-
-1 - Minhas lavouras
-2 - Avisos da semana
-3 - Previsão do tempo
-```
-
-```
-🚨 Avisos da semana
-
-🔴 Crítico · Feijão da Serra
-Frio de 8 °C na sexta (30/10), abaixo do limite de 12 °C para feijão.
-
-🟡 Atenção · Milharal da Divisa
-Chuva demais: 92,4 mm previstos na semana. O máximo para milho é 47,1 mm.
-```
-
-```
-🌤️ Previsão para Uberaba
-Canteiro de morango
-
-Qui 29/10  20° a 27°  🌧️ 33,4 mm
-Sex 30/10  20° a 26°  🌧️ 19,2 mm
-Sáb 31/10  19° a 28°  🌧️ 6,2 mm
-...
-💧 Chuva na semana: 73 mm
-```
+| | |
+|---|---|
+| ![Bot do Sentinela no WhatsApp: menu com três opções e a lista de lavouras](docs/imagens/10-bot-menu.png) | ![Avisos da semana no WhatsApp, por nível, com o que fazer em cada um](docs/imagens/11-bot-avisos.png) |
+| **Menu e lavouras** | **Avisos da semana**, com o que fazer |
+| ![Previsão de 7 dias de cada lavoura no WhatsApp, com a chuva da semana](docs/imagens/12-bot-previsao.png) | ![Fim da conversa com o bot, depois de a pessoa escrever sair](docs/imagens/13-bot-encerrar.png) |
+| **Previsão de 7 dias** de cada lavoura | **Fim da conversa**, com `sair` |
 
 O bot reconhece palavras-chave e números do menu; não usa modelo de linguagem. Os textos ficam em `WhatsAppService.java`, e o formato em `FormatoDoBot.java` e `MenuDoBot.java`.
 
